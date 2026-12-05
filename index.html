@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Medina Collective | Education, Consulting & International Development</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            medina: {
+              royal: '#0B2545',
+              deep: '#051121',
+              card: '#0f2f56',
+              emerald: '#0D5435',
+              emeraldLight: '#16794F',
+              gold: '#DFB743',
+              goldLight: '#F3D275',
+              ivory: '#FBF9F5',
+              sand: '#F2ECE1'
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-medina-deep text-slate-100 font-sans antialiased">
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 w-full z-40 bg-medina-royal/95 backdrop-blur-md border-b border-medina-gold/25">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <!-- Botanical Arch Logo SVG -->
+        <svg class="w-10 h-10 text-medina-gold shrink-0 drop-shadow-md" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="46" stroke="#DFB743" stroke-width="2" stroke-dasharray="2 3" opacity="0.6"/>
+          <path d="M50 8C30 8 16 26 16 48V88H84V48C84 26 70 8 50 8Z" stroke="#DFB743" stroke-width="2.5" fill="#0D5435" fill-opacity="0.35"/>
+          <path d="M50 14C35 14 22 29 22 48V82H78V48C78 29 65 14 50 14Z" stroke="#DFB743" stroke-width="1.2" stroke-opacity="0.7"/>
+          <path d="M50 80V42M50 42C44 36 34 38 30 46C38 48 46 44 50 42ZM50 42C56 36 66 38 70 46C62 48 54 44 50 42ZM50 56C42 52 35 55 32 62C40 63 47 59 50 56ZM50 56C58 52 65 55 68 62C60 63 53 59 50 56ZM50 68C44 65 39 67 37 72C43 73 48 70 50 68ZM50 68C56 65 61 67 63 72C57 73 52 70 50 68Z" stroke="#DFB743" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <span class="font-serif font-bold text-lg tracking-wide text-white block leading-tight">New Medina Collective</span>
+          <span class="text-[10px] tracking-widest uppercase text-medina-gold font-medium block">Global Education • Consulting • Development</span>
+        </div>
+      </div>
+      <div class="hidden lg:flex items-center gap-7 text-xs uppercase tracking-wider font-semibold text-slate-300">
+        <a href="#focus-areas" class="hover:text-medina-gold transition-colors">Focus Areas</a>
+        <a href="#founder" class="hover:text-medina-gold transition-colors">Founder & Leadership</a>
+        <a href="#contact" class="hover:text-medina-gold transition-colors">Consultations</a>
+      </div>
+      <a href="#contact" class="bg-gradient-to-r from-medina-gold to-medina-goldLight text-medina-deep text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded-full shadow-lg">
+        Book Consultation
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION WITH LOGO EMBLEM -->
+  <header class="pt-36 pb-20 px-6 text-center max-w-4xl mx-auto">
+    <div class="flex justify-center mb-6">
+      <div class="w-24 h-24 md:w-32 md:h-32 rounded-3xl bg-medina-royal/90 border border-medina-gold/40 p-3 shadow-2xl flex items-center justify-center backdrop-blur-md">
+        <svg class="w-full h-full text-medina-gold drop-shadow-[0_0_20px_rgba(223,183,67,0.4)]" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="46" stroke="#DFB743" stroke-width="2" stroke-dasharray="2 3" opacity="0.6"/>
+          <path d="M50 8C30 8 16 26 16 48V88H84V48C84 26 70 8 50 8Z" stroke="#DFB743" stroke-width="2.5" fill="#0D5435" fill-opacity="0.45"/>
+          <path d="M50 14C35 14 22 29 22 48V82H78V48C78 29 65 14 50 14Z" stroke="#DFB743" stroke-width="1.2" stroke-opacity="0.7"/>
+          <path d="M50 80V42M50 42C44 36 34 38 30 46C38 48 46 44 50 42ZM50 42C56 36 66 38 70 46C62 48 54 44 50 42ZM50 56C42 52 35 55 32 62C40 63 47 59 50 56ZM50 56C58 52 65 55 68 62C60 63 53 59 50 56ZM50 68C44 65 39 67 37 72C43 73 48 70 50 68ZM50 68C56 65 61 67 63 72C57 73 52 70 50 68Z" stroke="#DFB743" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-medina-gold/40 bg-medina-royal/80 text-medina-gold text-xs font-semibold tracking-widest uppercase mb-8">
+      ✦ Multidisciplinary & International Initiatives ✦
+    </div>
+    <h1 class="text-4xl md:text-6xl font-serif font-bold text-white tracking-tight leading-tight mb-6">
+      Rooted in Wisdom. <br />
+      <span class="italic bg-gradient-to-r from-medina-gold to-amber-200 bg-clip-text text-transparent">Growing Together.</span>
+    </h1>
+    <p class="text-slate-300 text-base md:text-lg max-w-2xl mx-auto mb-8">
+      A multidisciplinary education, training, consulting, and community development organization with an international footprint—grounded in Islamic values, professional integrity, accessibility, and systemic empowerment.
+    </p>
+    <a href="#contact" class="px-8 py-3.5 rounded-full bg-medina-gold text-medina-deep font-bold text-sm shadow-lg">
+      Request Virtual Consultation
+    </a>
+  </header>
+
+  <!-- CORE FOCUS AREAS -->
+  <section id="focus-areas" class="py-16 max-w-6xl mx-auto px-6 border-t border-slate-800">
+    <h2 class="text-2xl md:text-3xl font-serif font-bold text-white text-center mb-12">Core Areas of Focus</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl bg-medina-card border border-slate-800">
+        <h3 class="text-sm font-bold text-medina-gold mb-2">01. Professional Development & Capacity Building</h3>
+        <p class="text-xs text-slate-300">Adult education, workforce development, executive instructional coaching, and customized workshops.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-medina-card border border-slate-800">
+        <h3 class="text-sm font-bold text-medina-gold mb-2">02. Education & Curriculum Development</h3>
+        <p class="text-xs text-slate-300">Curriculum design, instructional resources, and culturally responsive learning frameworks.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-medina-card border border-slate-800">
+        <h3 class="text-sm font-bold text-medina-gold mb-2">03. Early Intervention & Disability Inclusion</h3>
+        <p class="text-xs text-slate-300">Developmental education, inclusive classroom practices, systemic accessibility, and family advocacy.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-medina-card border border-slate-800">
+        <h3 class="text-sm font-bold text-medina-gold mb-2">04. Child Protection & Safeguarding</h3>
+        <p class="text-xs text-slate-300">Prevention education, mandated/permissive reporting compliance, and trauma-informed practices.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-medina-card border border-slate-800">
+        <h3 class="text-sm font-bold text-medina-gold mb-2">05. Organizational Development & Consulting</h3>
+        <p class="text-xs text-slate-300">Policy writing, quality assurance (QA) frameworks, compliance, and strategic planning.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-medina-card border border-slate-800">
+        <h3 class="text-sm font-bold text-medina-gold mb-2">06. Family & Community Empowerment</h3>
+        <p class="text-xs text-slate-300">Parent workshops, multi-tiered community engagement, advocacy pipelines, and support systems.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-medina-card border border-medina-gold/40 lg:col-span-3 text-center">
+        <h3 class="text-base font-bold text-medina-gold mb-2">07. International Education & Humanitarian Development</h3>
+        <p class="text-xs text-slate-300 max-w-xl mx-auto">Collaborations with international NGOs, humanitarian entities, and cross-border academic institutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER SECTION -->
+  <section id="founder" class="py-16 bg-medina-card/40 border-y border-slate-800 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-2xl font-serif font-bold text-white mb-6">Founder & Principal Consultant</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left text-xs text-slate-300 bg-medina-deep p-6 rounded-2xl border border-medina-gold/30">
+        <div>
+          <p class="font-bold text-white mb-2">Academic Qualifications:</p>
+          <p>✦ M.S. Counseling & Human Services</p>
+          <p>✦ B.S. Child Studies</p>
+          <p>✦ Doctoral-Level Coursework in Developmental Psych</p>
+        </div>
+        <div>
+          <p class="font-bold text-white mb-2">Applied Practice:</p>
+          <p>✓ Certified PQAS Instructor</p>
+          <p>✓ Early Intervention & Disability Inclusion</p>
+          <p>✓ Clinical Internship & Policy Experience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSULTATION FORM -->
+  <section id="contact" class="py-20 px-6 max-w-xl mx-auto">
+    <div class="bg-medina-card p-8 rounded-3xl border border-medina-gold/40">
+      <h2 class="text-2xl font-serif font-bold text-white text-center mb-6">Schedule a Virtual Consultation</h2>
+      <form class="space-y-4">
+        <input type="text" placeholder="Full Name" class="w-full bg-medina-deep border border-slate-700 rounded-xl px-4 py-3 text-xs text-white" />
+        <input type="email" placeholder="Organization Email" class="w-full bg-medina-deep border border-slate-700 rounded-xl px-4 py-3 text-xs text-white" />
+        <textarea rows="3" placeholder="Project details or scope..." class="w-full bg-medina-deep border border-slate-700 rounded-xl px-4 py-3 text-xs text-white"></textarea>
+        <button type="button" class="w-full py-3.5 rounded-xl bg-medina-gold text-medina-deep font-bold text-xs uppercase tracking-wider">
+          Submit Consultation Request
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- AI REP WIDGET -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <button onclick="document.getElementById('chat').classList.toggle('hidden')" class="bg-gradient-to-r from-medina-royal to-medina-emerald border border-medina-gold text-medina-gold px-5 py-3 rounded-full text-xs font-bold shadow-2xl">
+      Ask New Medina AI
+    </button>
+    <div id="chat" class="hidden absolute bottom-14 right-0 w-80 bg-medina-royal border border-medina-gold/40 rounded-2xl shadow-2xl p-4">
+      <div class="font-bold text-sm text-white mb-2">New Medina Concierge</div>
+      <div class="text-xs text-slate-300 bg-medina-deep p-3 rounded-xl mb-3">
+        As-salamu alaykum! How can I assist you with our consulting, training, or international initiatives?
+      </div>
+      <input type="text" placeholder="Type inquiry..." class="w-full bg-medina-deep border border-slate-700 rounded-lg p-2 text-xs text-white" />
+    </div>
+  </div>
+</body>
+</html>
