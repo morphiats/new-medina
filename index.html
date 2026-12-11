@@ -202,6 +202,36 @@
           submitBtn.textContent = 'Submit Consultation Request';
         });
       </script>
+      <script>
+        const form = document.getElementById('consultationForm');
+        const statusEl = document.getElementById('formStatus');
+        const submitBtn = document.getElementById('submitBtn');
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+          try {
+            const res = await fetch(form.action, {
+              method: 'POST',
+              body: new FormData(form),
+              headers: { 'Accept': 'application/json' }
+            });
+            if (res.ok) {
+              form.reset();
+              statusEl.textContent = 'Thank you. Your consultation request has been received.';
+              statusEl.className = 'text-center text-xs pt-2 text-medina-gold font-semibold';
+            } else {
+              statusEl.textContent = 'Submission failed. Please try again shortly.';
+              statusEl.className = 'text-center text-xs pt-2 text-red-400';
+            }
+          } catch (err) {
+            statusEl.textContent = 'Network error. Please check your connection and try again.';
+            statusEl.className = 'text-center text-xs pt-2 text-red-400';
+          }
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Submit Consultation Request';
+        });
+      </script>
     </div>
   </section>
 
